@@ -65,7 +65,7 @@ class Visualizer:
         save_dir: str = "./results",
         grayscale: bool = False,
         pad_value: int = 0,
-        fps: int = 10,
+        fps: int = 16,
         mode: str = "rainbow",  # 'cool', 'optical_flow'
         linewidth: int = 2,
         show_first_frame: int = 10,

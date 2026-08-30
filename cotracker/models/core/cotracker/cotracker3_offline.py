@@ -230,4 +230,4 @@ class CoTrackerThreeOffline(CoTrackerThreeBase):
         else:
             train_data = None
 
-        return coord_preds[-1][..., :2], vis_preds[-1], confidence_preds[-1], train_data
+        return coord_preds[-1][..., :2], vis_preds[-1], confidence_preds[-1], x, train_data
